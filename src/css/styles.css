@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5;
+    background-image: url("../imagens/fundo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100% 100%;
+    font-size: 1.6rem;
+    overflow: hidden;
+}
+
+#icone-menu {
+    display: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 20rem;
+    border-bottom: 1px solid #cecece44;
+}
+
+header nav {
+    display: block;
+    width: 40%;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+header nav ul li a {
+    color: #fff2e7;
+    font-size: 1.8rem;
+    transition: .3s ease-in;
+}
+
+header nav ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+header .logo {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+}
+
+main {
+    width: 100%;
+    color: white;
+    padding: 2rem 10rem;
+}
+
+main .section-main {
+    max-width: 1200px;
+    display: flex;
+    align-items: start;
+    margin: 5rem auto;
+    justify-content: space-between;
+}
+
+main .section-main .main-texts {
+    display: flex;
+    flex-flow: column;
+    gap: 2rem;
+    align-items: self-start;
+    flex: 1;
+}
+
+main .section-main .line {
+    width: 15%;
+    margin: 0 2rem;
+    margin-right: 10rem;
+    height: 1px;
+    background-color: #ffffff5e;
+    align-self: self-end;
+    justify-self: start;
+    cursor: pointer;
+}
+
+main .section-main .main-texts button {
+    background-color: #ecd6c4;
+    color: #333;
+    padding: 1rem 1.7rem;
+    border: none;
+    outline: none;
+    font-size: 1.8rem;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+
+main .section-main .main-image {
+    width: 100%;
+    flex: 1;
+}
+
+main .section-main .main-image img {
+    width: 80%;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+    border: 8px solid #cecece;
+}
+
+
+main .section-skills {
+    width: 100%;
+    margin-top: 10rem;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 10rem;
+}
+
+main .section-skills h2 {
+    font-size: 2.1rem;
+}
+
+main .section-skills ul {
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+main .section-skills ul li {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #cecece;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-top: 1px solid #cecece44;
+    padding-top: 2rem;
+}
+
+@media (max-width: 1295px) {
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem 5rem;
+    }
+
+    header nav {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    header nav ul {
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    header nav ul li a {
+        flex: 1;
+        font-size: 1.5rem;
+    }
+
+    main .section-main .main-image {
+        width: 100%;
+        flex: 1;
+    }
+
+    main .section-main .main-image img {
+        width: 100%;
+        box-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+        border: 8px solid #cecece;
+    }
+}
+
+
+@media (max-width: 777px) {
+
+    main {
+        padding: 2rem 3rem;
+    }
+
+    body {
+        overflow: visible;
+        height: 100%;
+    }
+
+    main .section-main {
+        flex-flow: column;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+        gap: 2rem;
+    }
+
+    main .section-main .main-texts {
+        flex-flow: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    main .section-main .main-texts h1, p, button {
+        text-align: center;
+    }
+
+
+    main .section-main .main-image {
+        width: 100%;
+        flex: 1;
+    }
+
+    main .section-main .main-image img {
+        width: 100%;
+        box-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+        border: 8px solid #cecece;
+    }
+
+    main .section-main .line {
+        width: 70%;
+        margin-right: 10rem;
+        height: 1px;
+        background-color: #ffffff5e;
+        align-self: center;
+        margin: auto;
+        justify-self: center;
+        cursor: pointer;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    footer {
+        margin-bottom: 2rem;
+    }
+
+
+     header {
+        display: flex;
+        align-items: center;
+    }
+
+    header nav {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    header nav ul {
+        display: flex;
+        justify-content: end;
+        align-items: start;
+    }
+}
+
+
+@media (max-width: 500px) {
+    #icone-menu {
+        display: block;
+    }
+
+    header nav {
+        width: 20%;
+        display: none;
+        align-items: center;
+        justify-content: center;
+    }
+
+    header nav ul {
+        display: flex;
+        flex-flow: column;
+        justify-content: end;
+        align-items: start;
+    }
+}

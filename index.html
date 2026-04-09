@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/styles.css">
+    <title>Landing Page Bot</title>
+</head>
+<body>
+    
+    <header>
+        <img src="src/imagens/logo.png" alt="Logo Bot" class="logo">
+
+        <nav id="navagecao">
+            <ul>
+                <li><a href="#">Perfil</a></li>
+                <li><a href="#">Open Source</a></li>
+                <li><a href="#">Comandos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+
+        <img src="src/imagens/menu.png" id="icone-menu" class="abrir">
+    </header>
+
+    <main>
+        <section class="section-main">
+            <div class="main-texts">
+                <h1>Luca Bot</h1>
+
+                <p>Deixe sua comunidade mais segura de um jeito fácil</p>
+
+                <button>Me adicione!</button>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="main-image">
+                <img src="src/imagens/bot.png" alt="Bot">
+            </div>
+        </section>
+
+        <section class="section-skills">
+            <h2>O que ele faz por você?</h2>
+            <ul>
+                <li>1. Lorem <strong>ipsum dolor sit amet consectetur</strong>, adipisicing elit. Quas deleniti</li>
+                <li>2. Lorem ipsum <strong>dolor sit amet consectetur, adipisicing elit</strong>. Quas deleniti enim quis labore atque Quas deleniti enim quis labore atque</li>
+                <li>3. Lorem ipsum <em><strong>dolor sit amet consectetur</strong></em>, adipisicing elit. Quas deleniti enim quis labore atque</li>
+            </ul>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>
+            &copy; Landing page desenvolvido <strong><em>Lucas Moura</em></strong><br>
+        </p>
+    </footer>
+
+
+      <script>
+        var iconeMenu = document.getElementById("icone-menu");
+        var navegacao = document.getElementById("navagecao");
+
+        iconeMenu.addEventListener("click", function() {
+            if (navegacao.style.display === "block") {
+                navegacao.style.display = "none";
+            } else {
+                navegacao.style.display = "block";
+            }
+
+        });
+    </script>
+
+</body>
+</html>
